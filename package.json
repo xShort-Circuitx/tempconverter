@@ -1,0 +1,17 @@
+{
+  "name": "temperature-converter-app",
+  "version": "1.0.0",
+  "description": "A simple temperature converter with automated testing",
+  "main": "converter.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "temperature",
+    "converter",
+    "celsius",
+    "fahrenheit"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
